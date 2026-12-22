@@ -1,0 +1,80 @@
+# 陌生股＆冷門股研究儀表板 — 淺色簡潔研究報告風主題
+# 以乾淨白底、柔和灰卡片邊框與沉穩藍靛主色打造長時間閱讀友善介面
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+codeTextColor = "#1E293B"
+linkColor = "#1D4ED8"
+borderColor = "#E2E8F0"
+
+font = "'Noto Sans TC':https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+headingFont = "'Noto Sans TC':https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "20px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 700
+
+baseRadius = "0.65rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+redColor = "#DC2626"
+violetColor = "#7C3AED"
+grayColor = "#64748B"
+
+chartCategoricalColors = [
+    "#2563EB",
+    "#0D9488",
+    "#D97706",
+    "#7C3AED",
+    "#DB2777",
+    "#0284C7",
+    "#65A30D",
+    "#DC2626",
+]
+chartSequentialColors = [
+    "#EFF6FF",
+    "#DBEAFE",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#3B82F6",
+    "#2563EB",
+    "#1D4ED8",
+    "#1E40AF",
+    "#1E3A8A",
+]
+
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#334155"
+
+[theme.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+codeTextColor = "#1E293B"
+borderColor = "#E2E8F0"
+primaryColor = "#2563EB"
+linkColor = "#1D4ED8"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"

@@ -1,0 +1,17 @@
+# Python / 虛擬環境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Streamlit 機密與本地暫存
+.streamlit/secrets.toml
+*.tmp
+
+# 本地自動備份（Git 歷史已完整保存每次更新紀錄）
+data/backups/
+
+# 作業系統雜檔
+.DS_Store
+Thumbs.db
