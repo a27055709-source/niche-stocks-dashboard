@@ -98,20 +98,25 @@ with st.container(border=True):
         with c7:
             in_role = st.text_input("供應鏈定位", placeholder="例如 中游關鍵傳動零組件")
 
-        in_summary = st.text_area(
-            "公司簡述（2～3 句）*",
+        in_position = st.text_area(
+            "產業地位（市佔／排名或利基定位）*",
+            height=70,
+            placeholder="例如：台灣銀行業金融憑證安控市佔逾 90% 第一大供應商...",
+        )
+        in_moat = st.text_area(
+            "主要競爭力在哪 *",
             height=80,
-            placeholder="用兩三句話快速說明這間公司在做什麼、市場定位為何...",
+            placeholder="說明護城河、市佔率、認證門檻或技術領先處...",
         )
         in_products = st.text_area(
             "核心產品是什麼 *",
             height=80,
             placeholder="列出主要產品線與應用領域...",
         )
-        in_moat = st.text_area(
-            "競爭力在哪 *",
+        in_summary = st.text_area(
+            "公司簡述（2～3 句）*",
             height=80,
-            placeholder="說明護城河、市佔率、認證門檻或技術領先處...",
+            placeholder="用兩三句話快速說明這間公司在做什麼、市場定位為何...",
         )
 
         c8, c9 = st.columns([3, 1.5], vertical_alignment="bottom")
@@ -147,9 +152,10 @@ with st.container(border=True):
                 ("股票代號", in_code),
                 ("股名", in_name),
                 ("產業細分類", in_sub_sector),
-                ("公司簡述", in_summary),
+                ("產業地位", in_position),
+                ("主要競爭力在哪", in_moat),
                 ("核心產品", in_products),
-                ("競爭力在哪", in_moat),
+                ("公司簡述", in_summary),
             ]
             if not val.strip()
         ]
@@ -170,6 +176,7 @@ with st.container(border=True):
                         "sector": in_sector,
                         "sub_sector": in_sub_sector.strip(),
                         "supply_chain_role": in_role.strip(),
+                        "industry_position": in_position.strip(),
                         "summary": in_summary.strip(),
                         "products": in_products.strip(),
                         "competitive_advantage": in_moat.strip(),

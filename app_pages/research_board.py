@@ -151,12 +151,13 @@ if view_mode == "表格檢視":
                     "操作": action_label,
                     "代號": s["code"],
                     "股名": s["name"],
-                    "市場": s["market"],
                     "產業大分類": s["sector"],
                     "細分類": s["sub_sector"],
+                    "產業地位": s["industry_position"],
+                    "主要競爭力在哪": s["competitive_advantage"],
                     "核心產品": s["products"],
-                    "競爭力在哪": s["competitive_advantage"],
                     "公司簡述": s["summary"],
+                    "市場": s["market"],
                     "供應鏈定位": s["supply_chain_role"],
                     "題材標籤": s["tags"],
                     "研究狀態": s["status"],
@@ -172,8 +173,9 @@ if view_mode == "表格檢視":
         st.dataframe(
             display_df,
             hide_index=True,
-            height=min(620, 48 + len(display_df) * 44),
-            alt="符合篩選條件的台股陌生股與冷門股研究總表",
+            row_height=92,
+            height=min(760, 52 + len(display_df) * 94),
+            alt="符合篩選條件的台股陌生股與冷門股研究總表，含產業地位與主要競爭力分析",
             column_config={
                 "操作": st.column_config.ButtonColumn(
                     "詳情",
@@ -184,12 +186,13 @@ if view_mode == "表格檢視":
                 ),
                 "代號": st.column_config.TextColumn("代號", pinned=True, width="small"),
                 "股名": st.column_config.TextColumn("股名", pinned=True, width="small"),
-                "市場": st.column_config.TextColumn("市場", width="small"),
                 "產業大分類": st.column_config.TextColumn("產業大分類", width="small"),
                 "細分類": st.column_config.TextColumn("細分類", width="medium"),
+                "產業地位": st.column_config.TextColumn("產業地位", width="large"),
+                "主要競爭力在哪": st.column_config.TextColumn("主要競爭力在哪", width="large"),
                 "核心產品": st.column_config.TextColumn("核心產品", width="large"),
-                "競爭力在哪": st.column_config.TextColumn("競爭力在哪", width="large"),
                 "公司簡述": st.column_config.TextColumn("公司簡述", width="large"),
+                "市場": st.column_config.TextColumn("市場", width="small"),
                 "供應鏈定位": st.column_config.TextColumn("供應鏈定位", width="medium"),
                 "題材標籤": st.column_config.MultiselectColumn(
                     "題材標籤",
@@ -248,9 +251,10 @@ else:
                         f"{format_stars(s['rating'])}"
                     )
 
-                    st.markdown(f"**公司簡述**：{s['summary']}")
+                    st.markdown(f"**產業地位**：{s['industry_position'] or '尚未填寫'}")
+                    st.markdown(f"**主要競爭力在哪**：{s['competitive_advantage']}")
                     st.markdown(f"**核心產品**：{s['products']}")
-                    st.markdown(f"**競爭力在哪**：{s['competitive_advantage']}")
+                    st.markdown(f"**公司簡述**：{s['summary']}")
 
                     if s["tags"]:
                         st.markdown(" ".join(f":blue-badge[{tag}]" for tag in s["tags"]))

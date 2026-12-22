@@ -148,6 +148,7 @@ def filter_stocks(
                     rec["market"],
                     rec["sector"],
                     rec["sub_sector"],
+                    rec["industry_position"],
                     rec["products"],
                     rec["competitive_advantage"],
                     rec["summary"],
@@ -231,14 +232,17 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
 
     # 核心研究內容卡片
     with st.container(border=True):
-        st.markdown("**公司簡述**")
-        st.write(stock["summary"] or "尚未填寫公司簡述。")
+        st.markdown("**產業地位（市佔／排名／利基定位）**")
+        st.write(stock["industry_position"] or "尚未填寫產業地位。")
+
+        st.markdown("**主要競爭力在哪（護城河／門檻）**")
+        st.write(stock["competitive_advantage"] or "尚未填寫主要競爭力分析。")
 
         st.markdown("**核心產品是什麼**")
         st.write(stock["products"] or "尚未填寫核心產品。")
 
-        st.markdown("**競爭力在哪（護城河／門檻）**")
-        st.write(stock["competitive_advantage"] or "尚未填寫競爭力分析。")
+        st.markdown("**公司簡述**")
+        st.write(stock["summary"] or "尚未填寫公司簡述。")
 
         if stock["tags"]:
             st.markdown("**題材與關鍵字標籤**")
@@ -334,11 +338,17 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
                     value=stock["supply_chain_role"],
                     key=f"drawer_role_{code}",
                 )
-                edit_summary = st.text_area(
-                    "公司簡述（2～3 句）",
-                    value=stock["summary"],
-                    height=80,
-                    key=f"drawer_summary_{code}",
+                edit_position = st.text_area(
+                    "產業地位（市佔／排名／利基定位）",
+                    value=stock["industry_position"],
+                    height=75,
+                    key=f"drawer_position_{code}",
+                )
+                edit_moat = st.text_area(
+                    "主要競爭力在哪",
+                    value=stock["competitive_advantage"],
+                    height=85,
+                    key=f"drawer_moat_{code}",
                 )
                 edit_products = st.text_area(
                     "核心產品是什麼",
@@ -346,11 +356,11 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
                     height=80,
                     key=f"drawer_products_{code}",
                 )
-                edit_moat = st.text_area(
-                    "競爭力在哪",
-                    value=stock["competitive_advantage"],
+                edit_summary = st.text_area(
+                    "公司簡述（2～3 句）",
+                    value=stock["summary"],
                     height=80,
-                    key=f"drawer_moat_{code}",
+                    key=f"drawer_summary_{code}",
                 )
 
             submitted = st.form_submit_button(
@@ -376,6 +386,7 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
                         "sector": edit_sector,
                         "sub_sector": edit_sub_sector.strip() or stock["sub_sector"],
                         "supply_chain_role": edit_role.strip(),
+                        "industry_position": edit_position.strip(),
                         "summary": edit_summary.strip(),
                         "products": edit_products.strip(),
                         "competitive_advantage": edit_moat.strip(),

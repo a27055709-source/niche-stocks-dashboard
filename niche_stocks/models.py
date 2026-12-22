@@ -31,10 +31,10 @@ STATUS_ICONS: dict[str, str] = {
 DEFAULT_SECTORS: list[str] = [
     "資訊服務與資安",
     "通信網路與網安硬體",
+    "電子週邊與金融支付設備",
+    "電子零組件與利基設備",
     "半導體",
-    "電子零組件",
     "電腦及週邊設備",
-    "光電與通信網路",
     "電機機械",
     "化工材料",
     "生技醫療",
@@ -59,6 +59,7 @@ class StockRecord(TypedDict):
     market: str
     sector: str
     sub_sector: str
+    industry_position: str
     products: str
     competitive_advantage: str
     summary: str
@@ -148,6 +149,7 @@ def normalize_record(raw: dict[str, Any]) -> StockRecord:
         "market": market,
         "sector": str(raw.get("sector", "其他")).strip() or "其他",
         "sub_sector": str(raw.get("sub_sector", "未分類")).strip() or "未分類",
+        "industry_position": str(raw.get("industry_position", "")).strip(),
         "products": str(raw.get("products", "")).strip(),
         "competitive_advantage": str(raw.get("competitive_advantage", "")).strip(),
         "summary": str(raw.get("summary", "")).strip(),
