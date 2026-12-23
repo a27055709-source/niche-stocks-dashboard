@@ -1,7 +1,162 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23 14:03:25",
+  "updated_at": "2026-12-23 17:25:09",
   "stocks": [
+    {
+      "code": "6782",
+      "name": "視陽",
+      "market": "上市",
+      "sector": "生技醫療",
+      "sub_sector": "矽水膠拋棄式隱形眼鏡 ODM",
+      "industry_position": "亞洲最大、全球前五大矽水膠隱形眼鏡廠",
+      "products": "矽水膠日拋／月拋透明鏡片、彩色隱形眼鏡（彩拋）、散光與多焦等功能性隱形眼鏡代工",
+      "competitive_advantage": "亞洲最大、全球前五大矽水膠隱形眼鏡製造商；取得美 FDA、歐 CE、日 PMDA、中 NMPA 認證，具單體合成垂直整合與馬來西亞廠成本優勢",
+      "summary": "",
+      "supply_chain_role": "高階矽水膠隱形眼鏡 ODM",
+      "tags": [
+        "矽水膠隱眼",
+        "亞洲第一大",
+        "彩色日拋",
+        "馬來西亞產能"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-23",
+      "last_mentioned_date": "2026-12-23",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-23",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "6751",
+      "name": "智聯服務",
+      "market": "上櫃",
+      "sector": "資訊服務與資安",
+      "sub_sector": "半導體廠區 IT／OT 系統整合與智能櫃",
+      "industry_position": "宏碁旗下半導體廠區 IT／OT 整合商（半導體營收占比 >66%）",
+      "products": "企業 IT 系統整合與人力外包、半導體廠用智能櫃（線邊艙櫃／化學品櫃／晶圓檢驗櫃）、廠務無塵室機電工程",
+      "competitive_advantage": "宏碁集團旗下小金虎，營收 >66% 來自半導體高科技業；緊跟台灣晶圓大廠赴美日擴廠提供海外在地 IT／OT 維運",
+      "summary": "",
+      "supply_chain_role": "半導體廠務 IT／OT 整合商（宏碁集團）",
+      "tags": [
+        "宏碁集團",
+        "半導體 IT/OT",
+        "智能櫃",
+        "海外擴廠維運"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-23",
+      "last_mentioned_date": "2026-12-23",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-23",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "sector": "生技醫療",
+      "sub_sector": "創新長效型干擾素生物新藥",
+      "industry_position": "美國 NCCN 指南 PV 唯一首選新藥（毛利率近 90%）",
+      "products": "長效干擾素新藥 Ropeg（BESREMi，治真性紅血球增多症 PV，並拓展血小板過多症 ET）及便利型注射筆",
+      "competitive_advantage": "獲美 FDA、歐 EMA、日 PMDA、台 TFDA 藥證，並列美國 NCCN 指南 PV 治療唯一首選（Category 1）；自研自產自銷、毛利率近 90%",
+      "summary": "",
+      "supply_chain_role": "自研自產自銷生物新藥廠",
+      "tags": [
+        "FDA/EMA 藥證",
+        "NCCN 首選",
+        "血癌孤兒藥",
+        "高毛利新藥"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-23",
+      "last_mentioned_date": "2026-12-23",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-23",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "market": "上市",
+      "sector": "資訊服務與資安",
+      "sub_sector": "全方位系統整合、金融核心與 AI／雲端",
+      "industry_position": "台灣資訊服務業營收規模第一大龍頭",
+      "products": "金融核心系統、企業 ERP、資安、雲端建置、大數據與企業 AI 整合方案、跨境 IT 服務",
+      "competitive_advantage": "台灣資訊服務業營收規模第一大龍頭，獲台灣大哥大策略入股整合電信與 IT 資源；據點橫跨兩岸三地與東南亞",
+      "summary": "",
+      "supply_chain_role": "全方位大型系統整合商（台灣大策略入股）",
+      "tags": [
+        "資服龍頭",
+        "台灣大入股",
+        "企業 AI 整合",
+        "金融核心"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-23",
+      "last_mentioned_date": "2026-12-23",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-23",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "4105",
+      "name": "東洋",
+      "market": "上櫃",
+      "sector": "生技醫療",
+      "sub_sector": "微脂體困難學名藥、癌症用藥與疫苗",
+      "industry_position": "微脂體抗生素 Lipo-AB 美國市佔約 35%",
+      "products": "微脂體抗生素 Lipo-AB、癌症與重症新藥代理／自製（血癌／肺癌標靶）、公自費細胞流感與水痘疫苗",
+      "competitive_advantage": "主力困難學名藥 Lipo-AB 在美國市佔約 35%，六堵廠通過 PIC/S GMP 認證；台灣癌症重症用藥與流感疫苗主要供應商",
+      "summary": "",
+      "supply_chain_role": "特殊劑型困難學名藥與癌症新藥／疫苗廠",
+      "tags": [
+        "微脂體學名藥",
+        "美國市佔 35%",
+        "癌症新藥",
+        "細胞流感疫苗"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-23",
+      "last_mentioned_date": "2026-12-23",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-23",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
     {
       "code": "8272",
       "name": "全景軟體",
