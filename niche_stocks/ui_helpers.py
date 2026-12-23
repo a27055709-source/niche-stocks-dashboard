@@ -230,19 +230,13 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
 
     st.divider()
 
-    # 核心研究內容卡片
+    # 核心研究內容卡片（精簡 2 行硬派呈現，避免重複）
     with st.container(border=True):
-        st.markdown("**產業地位（市佔／排名／利基定位）**")
-        st.write(stock["industry_position"] or "尚未填寫產業地位。")
-
-        st.markdown("**主要競爭力在哪（護城河／門檻）**")
-        st.write(stock["competitive_advantage"] or "尚未填寫主要競爭力分析。")
-
-        st.markdown("**核心產品是什麼**")
+        st.markdown("**產品**")
         st.write(stock["products"] or "尚未填寫核心產品。")
 
-        st.markdown("**公司簡述**")
-        st.write(stock["summary"] or "尚未填寫公司簡述。")
+        st.markdown("**地位＆強項**")
+        st.write(stock["competitive_advantage"] or stock["industry_position"] or "尚未填寫地位與強項。")
 
         if stock["tags"]:
             st.markdown("**題材與關鍵字標籤**")

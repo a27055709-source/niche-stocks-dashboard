@@ -264,11 +264,8 @@ def dataframe_to_csv_bytes(records: list[StockRecord]) -> bytes:
                 "市場別": rec["market"],
                 "產業大分類": rec["sector"],
                 "產業細分類": rec["sub_sector"],
-                "產業地位": rec["industry_position"],
-                "主要競爭力在哪": rec["competitive_advantage"],
-                "核心產品": rec["products"],
-                "供應鏈定位": rec["supply_chain_role"],
-                "公司簡述": rec["summary"],
+                "產品": rec["products"],
+                "地位＆強項": rec["competitive_advantage"],
                 "題材標籤": "、".join(rec["tags"]),
             }
         )

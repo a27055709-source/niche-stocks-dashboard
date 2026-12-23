@@ -21,18 +21,13 @@ all_tags = sorted({tag for s in all_stocks for tag in s["tags"]})
 
 
 def _build_research_summary_cell(stock: StockRecord) -> str:
-    """將產業地位、競爭力、核心產品、供應鏈定位與公司簡述整併為單一結構化重點欄。"""
+    """以精簡 2 行硬派格式呈現核心產品與地位＆強項，避免重複與官話。"""
     parts: list[str] = []
-    if stock["industry_position"]:
-        parts.append(f"**地位**：{stock['industry_position']}")
-    if stock["competitive_advantage"]:
-        parts.append(f"**競爭力**：{stock['competitive_advantage']}")
     if stock["products"]:
         parts.append(f"**產品**：{stock['products']}")
-    if stock["supply_chain_role"]:
-        parts.append(f"**供應鏈**：{stock['supply_chain_role']}")
-    if stock["summary"]:
-        parts.append(f"**簡述**：{stock['summary']}")
+    strength = stock["competitive_advantage"] or stock["industry_position"]
+    if strength:
+        parts.append(f"**地位＆強項**：{strength}")
     return "  \n".join(parts)
 
 
