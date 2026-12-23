@@ -267,15 +267,9 @@ def dataframe_to_csv_bytes(records: list[StockRecord]) -> bytes:
                 "產業地位": rec["industry_position"],
                 "主要競爭力在哪": rec["competitive_advantage"],
                 "核心產品": rec["products"],
-                "公司簡述": rec["summary"],
                 "供應鏈定位": rec["supply_chain_role"],
+                "公司簡述": rec["summary"],
                 "題材標籤": "、".join(rec["tags"]),
-                "研究狀態": rec["status"],
-                "星等評分": rec["rating"],
-                "初次收錄日": rec["added_date"],
-                "最近提及日": rec["last_mentioned_date"],
-                "提及次數": rec["mention_count"],
-                "個人研究備註": rec["notes"],
             }
         )
     export_df = pd.DataFrame(rows)
