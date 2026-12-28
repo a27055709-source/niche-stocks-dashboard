@@ -1,7 +1,131 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23 17:25:09",
+  "updated_at": "2026-12-28 17:19:20",
   "stocks": [
+    {
+      "code": "8099",
+      "name": "大世科",
+      "market": "上櫃",
+      "sector": "資訊服務與資安",
+      "sub_sector": "AI 算力機房建置與企業系統整合",
+      "industry_position": "大同集團旗下 SI，具 AI 機房電力＋算力一條龍優勢",
+      "products": "NVIDIA／HPE／Dell AI 伺服器與資料中心建置、企業 LLM／RAG 導入、零信任資安與 MDR 託管、雲地混合與 ESG 能源管理系統",
+      "competitive_advantage": "大同集團（2371）旗下系統整合商，結合母公司重電／配電／儲能資源提供 AI 機房「電力＋算力」一條龍建置，主力客戶為政府、金融與製造業",
+      "summary": "",
+      "supply_chain_role": "企業系統整合與 AI 算力機房建置商（大同集團）",
+      "tags": [
+        "大同集團",
+        "AI 算力機房",
+        "系統整合",
+        "零信任資安"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-28",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-28",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "4556",
+      "name": "旭然",
+      "market": "上櫃",
+      "sector": "電機機械",
+      "sub_sector": "工業與半導體液體過濾設備及耗材",
+      "industry_position": "自有品牌 Filtrafine，近 98% 材料自製並打入晶圓代工大廠",
+      "products": "工業液體過濾濾心／濾袋／濾殼、UV 殺菌設備、半導體先進製程全氟（PFA／PTFE，10~20nm）化學品與 CMP 濾心、AI 伺服器液冷循環過濾",
+      "competitive_advantage": "自有品牌 Filtrafine，近 98% 材料垂直自製；具美 ASME、歐 CE、中 GB 認證，打入國內外晶圓代工大廠超純水與先進製程過濾供應鏈",
+      "summary": "",
+      "supply_chain_role": "半導體／工業液體過濾設備與耗材廠",
+      "tags": [
+        "半導體過濾耗材",
+        "AI 液冷過濾",
+        "自有品牌",
+        "ASME/CE 認證"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-28",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-28",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "2466",
+      "name": "冠西電",
+      "market": "上市",
+      "sector": "電子零組件與利基設備",
+      "sub_sector": "光耦合器、光電繼電器與光通訊元件",
+      "industry_position": "老牌光電繼電器廠，具印尼全製程去中化產線",
+      "products": "LED 節慶裝飾燈（占營收約 52%）、光耦合器、光電繼電器、磁簧感應器（合計約 43%），並切入 800G 光收發模組／MPO 元件與車用 BMS",
+      "competitive_advantage": "台灣老牌光電繼電器廠，具印尼蘇加武眉全製程產線提供去中化交貨，高階光通訊元件已導入高速封裝與 AI 光學檢測（AOI）驗證",
+      "summary": "",
+      "supply_chain_role": "光電繼電器與光通訊零組件廠",
+      "tags": [
+        "光電繼電器",
+        "800G 光通訊",
+        "印尼產線",
+        "去中化製造"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-28",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-28",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "網通、音訊與高速互連 IC 設計",
+      "industry_position": "台灣前三大 IC 設計、全球 PC 乙太網路與音訊晶片市佔第一",
+      "products": "乙太網路控制與交換器晶片（2.5G~25G）、PC 音訊編解碼器、Wi-Fi 7／藍牙晶片、車用乙太網路、USB4 與光通訊 PAM4 DSP 晶片",
+      "competitive_advantage": "台灣前三大 IC 設計廠；全球 PC 乙太網路晶片市佔 60~70% 第一、PC 音訊晶片市佔 >70% 第一、PC／消費路由器 Wi-Fi 市佔 20~30%",
+      "summary": "",
+      "supply_chain_role": "上游網通與多媒體 IC 設計廠",
+      "tags": [
+        "IC 設計前三",
+        "Wi-Fi 7",
+        "乙太網路龍頭",
+        "車用乙太網路"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-28",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-28",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
     {
       "code": "6782",
       "name": "視陽",
