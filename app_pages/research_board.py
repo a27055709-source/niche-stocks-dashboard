@@ -20,14 +20,19 @@ read_only = ctx.read_only
 all_tags = sorted({tag for s in all_stocks for tag in s["tags"]})
 
 
+def _safe_md(text: str) -> str:
+    """避免半形 ~ 觸發 Markdown 刪除線，或 $ 誤觸 LaTeX 公式。"""
+    return text.replace("~", "～").replace("$", r"\$")
+
+
 def _build_research_summary_cell(stock: StockRecord) -> str:
     """以精簡 2 行硬派格式呈現核心產品與地位＆強項，避免重複與官話。"""
     parts: list[str] = []
     if stock["products"]:
-        parts.append(f"**產品**：{stock['products']}")
+        parts.append(f"**產品**：{_safe_md(stock['products'])}")
     strength = stock["competitive_advantage"] or stock["industry_position"]
     if strength:
-        parts.append(f"**地位＆強項**：{strength}")
+        parts.append(f"**地位＆強項**：{_safe_md(strength)}")
     return "  \n".join(parts)
 
 

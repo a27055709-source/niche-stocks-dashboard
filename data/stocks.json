@@ -40,7 +40,7 @@
       "sector": "電機機械",
       "sub_sector": "工業與半導體液體過濾設備及耗材",
       "industry_position": "自有品牌 Filtrafine，近 98% 材料自製並打入晶圓代工大廠",
-      "products": "工業液體過濾濾心／濾袋／濾殼、UV 殺菌設備、半導體先進製程全氟（PFA／PTFE，10~20nm）化學品與 CMP 濾心、AI 伺服器液冷循環過濾",
+      "products": "工業液體過濾濾心／濾袋／濾殼、UV 殺菌設備、半導體先進製程全氟（PFA／PTFE，10～20nm）化學品與 CMP 濾心、AI 伺服器液冷循環過濾",
       "competitive_advantage": "自有品牌 Filtrafine，近 98% 材料垂直自製；具美 ASME、歐 CE、中 GB 認證，打入國內外晶圓代工大廠超純水與先進製程過濾供應鏈",
       "summary": "",
       "supply_chain_role": "半導體／工業液體過濾設備與耗材廠",
@@ -102,8 +102,8 @@
       "sector": "半導體",
       "sub_sector": "網通、音訊與高速互連 IC 設計",
       "industry_position": "台灣前三大 IC 設計、全球 PC 乙太網路與音訊晶片市佔第一",
-      "products": "乙太網路控制與交換器晶片（2.5G~25G）、PC 音訊編解碼器、Wi-Fi 7／藍牙晶片、車用乙太網路、USB4 與光通訊 PAM4 DSP 晶片",
-      "competitive_advantage": "台灣前三大 IC 設計廠；全球 PC 乙太網路晶片市佔 60~70% 第一、PC 音訊晶片市佔 >70% 第一、PC／消費路由器 Wi-Fi 市佔 20~30%",
+      "products": "乙太網路控制與交換器晶片（2.5G～25G）、PC 音訊編解碼器、Wi-Fi 7／藍牙晶片、車用乙太網路、USB4 與光通訊 PAM4 DSP 晶片",
+      "competitive_advantage": "台灣前三大 IC 設計廠；全球 PC 乙太網路晶片市佔 60～70% 第一、PC 音訊晶片市佔 >70% 第一、PC／消費路由器 Wi-Fi 市佔 20～30%",
       "summary": "",
       "supply_chain_role": "上游網通與多媒體 IC 設計廠",
       "tags": [
@@ -289,7 +289,7 @@
       "sub_sector": "身分認證、零信任與金融安控軟體",
       "industry_position": "台灣銀行業金融憑證安控市佔 >90% 第一",
       "products": "多因素身分認證、FIDO 無密碼驗證、零信任架構（ZTA）、金融 PKI 憑證／金鑰管理、智慧電表憑證",
-      "competitive_advantage": "台灣銀行業金融憑證安控市佔 >90% 第一；100% 自主研發、毛利率 70~75%；首批通過政府 ZTA 三階段認證，具後量子密碼（PQC）專利（緯創集團）",
+      "competitive_advantage": "台灣銀行業金融憑證安控市佔 >90% 第一；100% 自主研發、毛利率 70～75%；首批通過政府 ZTA 三階段認證，具後量子密碼（PQC）專利（緯創集團）",
       "summary": "",
       "supply_chain_role": "自主研發資安軟體商（緯創集團）",
       "tags": [
@@ -635,7 +635,7 @@
       "sub_sector": "銀行外匯 AML 與製造執行系統",
       "industry_position": "國銀海外分行外匯與 AML 系統領先商",
       "products": "銀行海外分行核心、外匯／SWIFT 與洗錢防制（AML／KYC）系統、自研 CiMes 製造執行系統、國際資安軟體代理",
-      "competitive_advantage": "本國銀行及海外分行外匯與 AML 法遵系統領先商，客戶轉換成本極高；高毛利軟體比重高，毛利率常態 40~55%",
+      "competitive_advantage": "本國銀行及海外分行外匯與 AML 法遵系統領先商，客戶轉換成本極高；高毛利軟體比重高，毛利率常態 40～55%",
       "summary": "",
       "supply_chain_role": "金融法遵核心軟體與系統整合商",
       "tags": [
