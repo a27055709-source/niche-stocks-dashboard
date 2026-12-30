@@ -1,7 +1,172 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30 23:20:45",
+  "updated_at": "2026-12-30 23:40:36",
   "stocks": [
+    {
+      "code": "8996",
+      "name": "高力",
+      "market": "上市",
+      "sector": "AI 伺服器與散熱",
+      "sub_sector": "板式熱交換器、燃料電池熱盒與 AI 液冷",
+      "industry_position": "台灣市佔 >80% 板式熱交換器廠、Bloom Energy 核心供應商",
+      "products": "硬銲型板式熱交換器（BPHE）、固態氧化物燃料電池核心熱盒（Hot Box）、AI 資料中心液冷分配裝置（CDM／CDU）",
+      "competitive_advantage": "台灣唯一、國內市佔逾 80%（全球約 5～7%）硬銲型板式熱交換器廠；美系燃料電池龍頭 Bloom Energy 核心供應商，兼具氫能與 AI 液冷雙主軸",
+      "summary": "",
+      "supply_chain_role": "熱交換器、氫能熱盒與 AI 液冷關鍵元件廠",
+      "tags": [
+        "AI 液冷 CDU",
+        "Bloom Energy",
+        "燃料電池熱盒",
+        "板式熱交換器"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 1178.06,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "7769",
+      "name": "鴻勁",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "AI／HPC 晶片測試分類機與主動溫控系統",
+      "industry_position": "全球高功耗 AI／HPC 晶片 FT 測試分類機市佔 90% 霸主",
+      "products": "半導體後段 IC 測試分類機（Test Handler）、毫秒級主動式溫控系統（ATC），涵蓋最終測試（FT）與系統級測試（SLT）",
+      "competitive_advantage": "全球 FT／SLT 分選機市佔約 30%，在 NVIDIA 等高功耗 AI／HPC 晶片 FT 測試領域市佔高達 90% 居霸主地位，打入全球一線 IC 設計與封測廠",
+      "summary": "",
+      "supply_chain_role": "半導體後段測試分類機與主動溫控設備霸主",
+      "tags": [
+        "AI 晶片測試霸主",
+        "FT 市佔 90%",
+        "ATC 主動溫控",
+        "NVIDIA 供應鏈"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 4469.1,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "7728",
+      "name": "光焱科技",
+      "market": "上櫃",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "矽光子與光電半導體晶圓級檢測設備",
+      "industry_position": "光電半導體自主檢測設備商，卡位矽光子／CPO 晶圓檢測",
+      "products": "模擬光源、量子效率（QE）量測系統、車用影像感測器（CIS）檢測設備、矽光子（SiPh）與 CPO 晶圓級光電檢測系統",
+      "competitive_advantage": "四大核心光學技術 100% 自主研發，全球數千篇頂級期刊採用其科研檢測設備；成功打入半導體 CIS、矽光子與 CPO 晶圓級檢測供應鏈",
+      "summary": "",
+      "supply_chain_role": "上游光電與矽光子檢測設備廠",
+      "tags": [
+        "矽光子檢測",
+        "CPO 設備",
+        "CIS 影像檢測",
+        "自主光學技術"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 59.37,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6957",
+      "name": "裕慶-KY",
+      "market": "上市",
+      "sector": "傳產與消費利基",
+      "sub_sector": "北美連鎖零售商用展示架與智慧零售設備",
+      "industry_position": "北美大型零售通路（Lowe's／CVS）商用展示架主力供應商",
+      "products": "客製化商用金屬展示架（主力）、結合 IoT 電子標籤之智慧零售展示架、家用門鎖與金屬鈑金加工",
+      "competitive_advantage": "北美大型連鎖零售通路（Lowe's、CVS、Kohl's 等）重要商用展示架供應商，具備前端設計、模具製造到全球物流安裝一站式服務能力",
+      "summary": "",
+      "supply_chain_role": "商用金屬與智慧零售展示架一站式製造商",
+      "tags": [
+        "北美零售通路",
+        "商用展示架",
+        "智慧電子標籤",
+        "一站式服務"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 263.87,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6933",
+      "name": "AMAX-KY",
+      "market": "上市",
+      "sector": "AI 伺服器與散熱",
+      "sub_sector": "AI 液冷整機櫃與資料中心方案",
+      "industry_position": "歐美高階 AI 液冷整機櫃與 NeoCloud 系統整合商",
+      "products": "AI 高效能運算（HPC）伺服器、高密度儲存、全密封式液冷整機櫃（Liquid-cooled Rack）與 AI Factory 整合系統",
+      "competitive_advantage": "北美與歐洲高階 AI 私有雲／NeoCloud 系統整合商；掌握冷板、CDU 分水盤到整櫃熱模擬全棧液冷技術，並自建 HostMax 液冷燒機託管中心",
+      "summary": "",
+      "supply_chain_role": "AI 液冷整機櫃與資料中心整合商",
+      "tags": [
+        "AI 液冷整櫃",
+        "NeoCloud",
+        "AI Factory",
+        "全棧液冷"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 110.94,
+      "market_cap_updated_at": "2026-12-30"
+    },
     {
       "code": "6922",
       "name": "宸曜",
@@ -69,6 +234,72 @@
       "market_cap_updated_at": "2026-12-30"
     },
     {
+      "code": "6805",
+      "name": "富世達",
+      "market": "上市",
+      "sector": "AI 伺服器與散熱",
+      "sub_sector": "摺疊機軸承與 AI 水冷快接頭",
+      "industry_position": "奇鋐集團旗下，全球摺疊機軸承主力暨 NVIDIA 水冷快接頭供應商",
+      "products": "摺疊手機精密轉軸（含三折／內外折機鉸鏈）、AI 伺服器液冷快接頭模組（QD／UQD）、高強度伺服器滑軌（RVL）",
+      "competitive_advantage": "散熱大廠奇鋐集團旗下，全球摺疊機轉軸主力廠；將微米級精密機構技術跨入 NVIDIA GB200／GB300 機櫃液冷快接頭供應鏈",
+      "summary": "",
+      "supply_chain_role": "精密轉軸與 AI 伺服器液冷快接頭廠（奇鋐集團）",
+      "tags": [
+        "AI 水冷快接頭",
+        "奇鋐集團",
+        "摺疊機軸承",
+        "NVIDIA 供應鏈"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 908.34,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6670",
+      "name": "復盛應用",
+      "market": "上市",
+      "sector": "傳產與消費利基",
+      "sub_sector": "全球第一大高爾夫球桿頭與精密金屬成型",
+      "industry_position": "全球第一大高爾夫球桿頭廠（高階市佔 40～45%）",
+      "products": "高爾夫球桿頭、碳纖維桿身與套桿組（主力），併購延伸至冰上曲棍球鞋、極限運動靴、航太／車用精密零件與手工具",
+      "competitive_advantage": "全球最大高爾夫球桿頭製造商（高階球具全球市佔 40～45%）；堅持純 OEM／ODM 不做自有品牌，獲 Callaway、Titleist、PING 深度信賴，越南廠具高產能比重",
+      "summary": "",
+      "supply_chain_role": "全球高爾夫球具與精密金屬成型 OEM／ODM 龍頭",
+      "tags": [
+        "全球第一大",
+        "高爾夫球桿頭",
+        "越南廠產能",
+        "隱形冠軍"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 405.62,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
       "code": "6526",
       "name": "達發",
       "market": "上市",
@@ -99,6 +330,171 @@
       ],
       "is_demo": false,
       "market_cap_ntd_b": 1502.52,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "高階邏輯 IC 測試座與液冷測試介面",
+      "industry_position": "全球高階邏輯 IC 測試座領先大廠（AI/HPC 占比 >70%）",
+      "products": "超大封裝高功耗 AI／GPU／ASIC 測試座（HyperSocket）、垂直與 MEMS 探針卡、液冷測試座與熱溫控設備",
+      "competitive_advantage": "全球高階邏輯 IC 測試座領先大廠，AI 與 HPC 營收占比長期逾 70%；採 All-in-House 垂直製造，打入全球四大 CSP 與頂尖 AI 晶片廠",
+      "summary": "",
+      "supply_chain_role": "高階半導體測試座與探針卡整合廠",
+      "tags": [
+        "高階測試座龍頭",
+        "AI/HPC 占比 70%",
+        "液冷測試",
+        "超大封裝"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 965.76,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6510",
+      "name": "精測",
+      "market": "上櫃",
+      "sector": "半導體",
+      "sub_sector": "高階 AI／HPC 晶圓測試卡與 IC 測試板",
+      "industry_position": "高階 AI GPU／ASIC 晶圓測試介面領先廠（毛利率 >55%）",
+      "products": "晶圓測試卡（占營收約 60～65%）、IC 封裝後測試板、MEMS 探針與老化測試方案（應用於 AI GPU、ASIC、手機 AP 與高速網通）",
+      "competitive_advantage": "次世代 AI GPU 與高階 ASIC 測試介面領先廠（法人估相關市佔約 50%），自研 iSD 智慧設計平台，毛利率常駐 55% 以上",
+      "summary": "",
+      "supply_chain_role": "上游半導體晶圓測試卡與 IC 測試板廠",
+      "tags": [
+        "AI 測試介面",
+        "晶圓測試卡",
+        "MEMS 探針",
+        "高毛利"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 572.96,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6426",
+      "name": "統新",
+      "market": "上市",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "高階 DWDM 薄膜濾光片與精密鍍膜",
+      "industry_position": "高階 DWDM 薄膜濾光片關鍵廠（200～250 層鍍膜）",
+      "products": "光通訊薄膜濾光片（TFF）、高密度波長多工器（DWDM）濾光片、光收發器（POSA／LOSA）濾光片、光纖陣列（FAU）前端抗反射鍍膜",
+      "competitive_advantage": "全球高階光通訊薄膜濾光片關鍵供應商，具備 200～250 層以上精密鍍膜製程能力，對應 800G／1.6T 光模組與資料中心跨園區互連需求",
+      "summary": "",
+      "supply_chain_role": "上游光通訊精密濾光片廠",
+      "tags": [
+        "光通訊濾光片",
+        "800G/1.6T",
+        "DWDM 鍍膜",
+        "矽光子"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 98.78,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "sector": "通信網路與網安硬體",
+      "sub_sector": "企業網通、低軌衛星終端與車用電子",
+      "industry_position": "緯創集團網通龍頭、SpaceX 低軌衛星地面終端主力供應商",
+      "products": "Wi-Fi 6／7 路由器與 5G FWA、800G 交換器（網通占逾五成）、SpaceX Starlink 低軌衛星地面終端與相位陣列天線、車用 ADAS 雷達與車聯網模組",
+      "competitive_advantage": "緯創集團旗下大型網通龍頭，為全球低軌衛星龍頭 SpaceX 地面終端主力供應商；具台、越、中、墨跨國產能配置",
+      "summary": "",
+      "supply_chain_role": "大型網通、低軌衛星終端與車用電子大廠（緯創集團）",
+      "tags": [
+        "低軌衛星",
+        "SpaceX 供應鏈",
+        "800G 交換器",
+        "緯創集團"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 1312.41,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "market": "上櫃",
+      "sector": "半導體",
+      "sub_sector": "半導體探針卡與先進溫控測試設備",
+      "industry_position": "台灣第一大、全球前五大探針卡廠（AI ASIC 探針卡高市佔）",
+      "products": "懸臂式（CPC）／垂直式（VPC）／微機電（MEMS）探針卡（占營收逾 70%）、高科技溫控與 CPO 矽光子測試設備",
+      "competitive_advantage": "台灣第一大、全球前五大探針卡廠（全球非記憶體市佔約 10%，部分美系 CSP 委外 AI ASIC 探針卡市佔逾 60%），具備自製探針與規模優勢",
+      "summary": "",
+      "supply_chain_role": "半導體探針卡與先進測試設備龍頭",
+      "tags": [
+        "探針卡龍頭",
+        "MEMS/VPC",
+        "AI ASIC 測試",
+        "CPO 測試設備"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 2998.23,
       "market_cap_updated_at": "2026-12-30"
     },
     {
@@ -168,6 +564,105 @@
       "market_cap_updated_at": "2026-12-30"
     },
     {
+      "code": "5274",
+      "name": "信驊",
+      "market": "上櫃",
+      "sector": "半導體",
+      "sub_sector": "伺服器遠端管理晶片 BMC",
+      "industry_position": "全球伺服器 BMC 晶片霸主（市佔 70～80% 第一、毛利率近 70%）",
+      "products": "伺服器遠端管理晶片（BMC，占營收逾 90%）、Bridge IC、I/O Expander、平台信任根（PRoT）安全晶片",
+      "competitive_advantage": "台股股王、全球伺服器 BMC 晶片絕對霸主（全球市佔高達 70～80%）；與 AWS／微軟／Meta 韌體深度綁定、驗證期長達 2～3 年，毛利率近 70%",
+      "summary": "",
+      "supply_chain_role": "上游伺服器遠端管理晶片（BMC）絕對龍頭",
+      "tags": [
+        "台股股王",
+        "BMC 市佔 70～80%",
+        "高毛利 IC",
+        "AI 伺服器"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 4038.11,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "market": "上櫃",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "InP 雷射晶粒與 800G 光收發模組",
+      "industry_position": "北美 DCI 相干光模組與 16 波長 CW Laser 垂直整合代工廠",
+      "products": "磷化銦（InP）連續波雷射（CW Laser）／EML 晶粒、400G／800G ZR 相干光模組與光學引擎代工（往 1.6T 演進）",
+      "competitive_advantage": "具 16 波長 CW Laser 晶粒自製到光模組封裝垂直整合能力，為北美資料中心互連（DCI）相干光模組重要代工廠，卡位 Marvell 等大廠 CPO 外置光源生態系",
+      "summary": "",
+      "supply_chain_role": "雷射晶粒與高速光模組垂直整合代工廠",
+      "tags": [
+        "CW Laser",
+        "800G ZR 光模組",
+        "CPO 矽光子",
+        "Marvell 生態系"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 449.83,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "4971",
+      "name": "IET-KY",
+      "market": "上櫃",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "MBE 分子束化合物半導體磊晶片",
+      "industry_position": "全球 MBE 分子束磊晶領先商（美國德州在地製造）",
+      "products": "磷化銦（InP）HBT／pHEMT 磊晶片、砷化鎵（GaAs）磊晶片、銻化鎵（GaSb）紅外線感測磊晶片",
+      "competitive_advantage": "全球分子束磊晶（MBE）技術領先商，在高速 200G 光偵測器（PD）與國防／量子感測具高技術門檻；產能位於美國德州，無關稅風險",
+      "summary": "",
+      "supply_chain_role": "最上游 InP／GaAs／GaSb 磊晶片廠",
+      "tags": [
+        "MBE 磊晶",
+        "200G PD 光通訊",
+        "美國德州製造",
+        "國防量子感測"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 133.65,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
       "code": "4566",
       "name": "時碩工業",
       "market": "上市",
@@ -198,6 +693,39 @@
       ],
       "is_demo": false,
       "market_cap_ntd_b": 81.75,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3693",
+      "name": "營邦",
+      "market": "上櫃",
+      "sector": "AI 伺服器與散熱",
+      "sub_sector": "AI 伺服器準系統與高密度儲存平台",
+      "industry_position": "AI 伺服器準系統與儲存平台商（NVIDIA／AMD 雙生態系）",
+      "products": "支援 NVIDIA／AMD GPU 之 AI 伺服器準系統與整機（L10）、高密度 AI 儲存平台（JBOD／JBOF／NVMe eSSD）、高功率液冷機櫃",
+      "competitive_advantage": "從機殼延伸至 BIOS 韌體與 L10 整機出貨；同時切入 NVIDIA BlueField DPU 儲存生態系與 AMD 大型機櫃（Helios）關鍵供應鏈",
+      "summary": "",
+      "supply_chain_role": "AI 伺服器準系統、儲存與機櫃系統商",
+      "tags": [
+        "AI 伺服器準系統",
+        "AI 儲存平台",
+        "NVIDIA/AMD 生態系",
+        "液冷機櫃"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 215.38,
       "market_cap_updated_at": "2026-12-30"
     },
     {
@@ -234,6 +762,303 @@
       "market_cap_updated_at": "2026-12-30"
     },
     {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "先進製程 AI ASIC 設計與量產服務",
+      "industry_position": "全球高階 AI ASIC 設計服務與量產頂尖領導廠",
+      "products": "北美 CSP 與 HPC 客戶自研 AI 晶片委託設計（NRE）及晶圓量產統包服務（Turnkey，涵蓋台積電 3nm／2nm 先進製程）",
+      "competitive_advantage": "全球高階 AI ASIC 設計服務與量產頂尖領導廠，深度綁定北美超大型雲端巨頭，具備百億級專案之先進製程執行力與 CoWoS 供應鏈調度能力",
+      "summary": "",
+      "supply_chain_role": "上游 AI ASIC 委託設計與量產服務廠",
+      "tags": [
+        "AI ASIC 龍頭",
+        "北美 CSP",
+        "3nm/2nm 先進製程",
+        "CoWoS"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 3384.92,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "market": "上市",
+      "sector": "AI 伺服器與散熱",
+      "sub_sector": "半導體封裝均熱片與無接縫水冷板",
+      "industry_position": "全球 AI／伺服器晶片封裝均熱片（IHS）龍頭（毛利率近 50%）",
+      "products": "CPU／GPU 晶片封裝均熱片（IHS／3D VC 複合均熱片）與加強框、高精密水冷板與分歧管、CPU 扣件（ILM）、車用導線架",
+      "competitive_advantage": "全球高階伺服器與 AI 晶片均熱片（IHS）龍頭，NVIDIA 及先進封裝核心散熱夥伴；頂級精密沖壓鍛造無接縫防漏水冷板，毛利率常態逼近 50%",
+      "summary": "",
+      "supply_chain_role": "上游半導體封裝均熱片與高階水冷板龍頭",
+      "tags": [
+        "晶片均熱片龍頭",
+        "水冷板",
+        "NVIDIA 供應鏈",
+        "高毛利散熱"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 8199.24,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3563",
+      "name": "牧德",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "高階 PCB／載板與先進封裝 AOI 檢測設備",
+      "industry_position": "高階 PCB AOI 檢測市佔約 90%，切入先進封裝檢測設備",
+      "products": "AI 伺服器板／ABF 載板／高速光模組用高階自動光學檢測（AOI）與四線電測機、半導體晶圓 AOI、封裝六面檢與 FOPLP 檢測設備",
+      "competitive_advantage": "高階 PCB AOI 檢測設備市佔率達約 90%；跨入高單價半導體與先進封裝檢測，毛利率朝 60% 以上水準靠攏",
+      "summary": "",
+      "supply_chain_role": "上游 PCB／載板與半導體光學檢測設備廠",
+      "tags": [
+        "AOI 檢測龍頭",
+        "先進封裝檢測",
+        "FOPLP",
+        "毛利率 60%"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 373.53,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "market": "上櫃",
+      "sector": "半導體",
+      "sub_sector": "嵌入式非揮發性記憶體與資安矽智財 IP",
+      "industry_position": "台灣最大、全球前十大純 IP 授權廠（毛利率近 100%）",
+      "products": "嵌入式非揮發性記憶體矽智財（eNVM IP：NeoFuse OTP／MTP）、實體不可複製功能資安 IP（NeoPUF 硬體信任根與後量子密碼 PQC 方案）",
+      "competitive_advantage": "全球前十大、台灣最大純 IP 授權廠；純收取授權金與長尾權利金、毛利率近 100% 且無庫存壓力，NeoFuse 在 28nm 以下先進製程滲透率極高",
+      "summary": "",
+      "supply_chain_role": "最上游純半導體矽智財（IP）授權商",
+      "tags": [
+        "純 IP 龍頭",
+        "毛利率近 100%",
+        "eNVM 記憶體 IP",
+        "後量子密碼"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 2972.54,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "market": "上櫃",
+      "sector": "通信網路與網安硬體",
+      "sub_sector": "低軌衛星高頻微波／毫米波元件",
+      "industry_position": "國際低軌衛星高頻微波／毫米波元件關鍵領先廠（衛星占比近 80%）",
+      "products": "低軌衛星酬載與地面閘道站用微波／毫米波濾波器、雙工器、耦合器（低軌衛星占營收近八成）、衛星間雷射光通訊（OISL）與 D2C 元件",
+      "competitive_advantage": "全球少數打入國際頂級低軌衛星營運商之高頻被動元件關鍵廠，具微米級毫米波精密電鍍加工能力與完整太空飛行履歷（Flight Heritage）",
+      "summary": "",
+      "supply_chain_role": "上游低軌衛星高頻微波被動元件廠",
+      "tags": [
+        "低軌衛星",
+        "毫米波濾波器",
+        "太空飛行履歷",
+        "高毛利利基"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 1026.24,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3450",
+      "name": "聯鈞",
+      "market": "上市",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "高功率雷射封裝與主動光纜",
+      "industry_position": "全球雷射二極體封測與 COSA 代工龍頭之一（良率約 99%）",
+      "products": "高階雷射光學次模組封裝（COS／COSA）、400G／800G 主動光纜（AOC）與光收發模組、子公司捷敏-KY 功率半導體封測",
+      "competitive_advantage": "全球雷射二極體封測與 COSA 代工龍頭之一；EML／CW Laser 高功率雷射封裝良率達約 99%，打入美系大型 CSP 與非中供應鏈",
+      "summary": "",
+      "supply_chain_role": "中下游高功率雷射封裝與 AOC 代工廠",
+      "tags": [
+        "COS 雷射封裝",
+        "800G AOC",
+        "矽光子",
+        "美系 CSP 供應鏈"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 399.89,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "台積電系 SoC／AI ASIC 設計代工與高速 IP",
+      "industry_position": "台灣第一大 IC 設計服務商（台積電持股近 35%）",
+      "products": "晶圓量產統包服務（Turnkey，占營收逾八成）、先進製程委託設計（NRE）、自研 HBM 控制器與 UCIe／GLink 晶粒互連介面 IP",
+      "competitive_advantage": "台灣第一大 IC 設計服務商，台積電為最大股東（持股近 35%），在台積電 3nm／2nm 及 CoWoS／SoIC 先進封裝產能支援具獨厚優勢",
+      "summary": "",
+      "supply_chain_role": "上游 SoC／AI ASIC 設計服務與 HBM IP 廠（台積電集團）",
+      "tags": [
+        "台積電集團",
+        "AI ASIC",
+        "HBM 介面 IP",
+        "CoWoS/SoIC"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 9186.45,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3374",
+      "name": "精材",
+      "market": "上櫃",
+      "sector": "半導體",
+      "sub_sector": "12 吋晶圓測試與晶圓級尺寸封裝",
+      "industry_position": "台積電轉投資之晶圓級封裝與 12 吋晶圓測試廠",
+      "products": "晶圓測試服務（占營收約 43～48%）、3D 感測與車用／手機 CIS 晶圓級尺寸封裝（WLCSP，約 33～45%）、晶圓級後護層封裝（PPI）與晶背銅加工",
+      "competitive_advantage": "台積電轉投資之晶圓級封測廠（泛台積電大聯盟），緊密配合台積電擴大 12 吋晶圓測試與高效能運算晶背加工業務",
+      "summary": "",
+      "supply_chain_role": "後段晶圓級封測與晶圓測試廠（台積電聯盟）",
+      "tags": [
+        "台積電聯盟",
+        "12 吋晶圓測試",
+        "WLCSP 封裝",
+        "CIS 感測"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 748.97,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3163",
+      "name": "波若威",
+      "market": "上櫃",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "光纖被動元件與 CPO 分纖盒",
+      "industry_position": "台灣光纖被動元件 ODM 龍頭、NVIDIA CPO 分纖盒供應鏈",
+      "products": "高密度波分多工器（WDM）、光纖陣列（FAU）、高通道光纖分纖盒（Shuffle Box）與光能量放大／分支被動元件",
+      "competitive_advantage": "台灣光纖被動元件 ODM 龍頭，自研自動化光耦合對準設備；打入 NVIDIA Spectrum-X 等次世代 CPO 交換器光纖配線供應鏈（40～72+ 通道）",
+      "summary": "",
+      "supply_chain_role": "中游光纖被動元件與 CPO 配線大廠",
+      "tags": [
+        "CPO 分纖盒",
+        "NVIDIA 供應鏈",
+        "光纖被動元件",
+        "800G/1.6T"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 370.14,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
       "code": "3147",
       "name": "大綜",
       "market": "上櫃",
@@ -264,6 +1089,39 @@
       ],
       "is_demo": false,
       "market_cap_ntd_b": 164.26,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3081",
+      "name": "聯亞",
+      "market": "上櫃",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "矽光子連續波雷射 InP 磊晶片",
+      "industry_position": "全球矽光子高功率 CW Laser InP 磊晶片核心霸主",
+      "products": "磷化銦（InP）與砷化鎵（GaAs）雷射磊晶片、檢光器磊晶片，主力為 AI 資料中心矽光子用高功率連續波雷射（CW Laser）磊晶",
+      "competitive_advantage": "全球少數能大規模量產高速矽光子 InP 磊晶片的核心供應商，800G／1.6T 已量產並直接供應美系 CSP；與住友電工簽訂基板供貨長約",
+      "summary": "",
+      "supply_chain_role": "最上游矽光子雷射磊晶片廠",
+      "tags": [
+        "矽光子磊晶",
+        "CW Laser",
+        "800G/1.6T",
+        "美系 CSP 供應鏈"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 1426.17,
       "market_cap_updated_at": "2026-12-30"
     },
     {
@@ -363,6 +1221,105 @@
       ],
       "is_demo": false,
       "market_cap_ntd_b": 45.47,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "market": "上市",
+      "sector": "光通訊與矽光子",
+      "sub_sector": "GaAs／InP 化合物半導體磊晶片",
+      "industry_position": "全球無線通訊 GaAs 磊晶第一大、AI 光通訊 PD 磊晶市佔 >80%",
+      "products": "砷化鎵（GaAs）與磷化銦（InP）磊晶片，應用於手機 PA、Wi-Fi 7 及光通訊光偵測器（PD）／雷射二極體（LD）／VCSEL",
+      "competitive_advantage": "全球第二大、無線通訊領域全球第一大 GaAs 磊晶廠；AI 資料中心高速光通訊 PD 磊晶市佔逾 80%，打入 Skyworks、Qorvo 等國際 IDM 大廠",
+      "summary": "",
+      "supply_chain_role": "最上游化合物半導體磊晶片龍頭",
+      "tags": [
+        "GaAs 磊晶龍頭",
+        "光通訊 PD 市佔 80%",
+        "800G/1.6T",
+        "Wi-Fi 7"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 529.16,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "2404",
+      "name": "漢唐",
+      "market": "上市",
+      "sector": "綠能環保與廠務工程",
+      "sub_sector": "半導體無塵室與機電統包工程",
+      "industry_position": "台灣 12 吋晶圓廠無塵室統包絕對龍頭（台積電市佔 >70%）",
+      "products": "高科技廠房整廠規劃設計、無塵室建置、空調／給排水／中央監控與機台管路二次配（Hook-up）系統整合統包工程（占營收近 100%）",
+      "competitive_advantage": "台灣 12 吋半導體晶圓廠無塵室與機電統包絕對龍頭（台積電先進製程廠市佔估逾 70%），承接台灣及美國亞利桑那建廠大單，在手訂單突破千億元",
+      "summary": "",
+      "supply_chain_role": "上游半導體無塵室與機電統包工程龍頭",
+      "tags": [
+        "無塵室龍頭",
+        "台積電建廠",
+        "千億在手訂單",
+        "高配息工程"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 1783.09,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "market": "上市",
+      "sector": "通信網路與網安硬體",
+      "sub_sector": "資料中心高速白牌交換器與 AI 加速模組",
+      "industry_position": "全球資料中心白牌交換器市佔第一大（40～49%）",
+      "products": "400G／800G／1.6T 資料中心乙太網路白牌交換器、美系 CSP 客製 AI 加速器模組、光路交換器（OCS）與 CPO 相關設備",
+      "competitive_advantage": "全球資料中心白牌交換器市佔第一大龍頭（市佔約 40～49%），與 Amazon、Meta 等北美超大型雲端巨頭深度協同設計（JDM）",
+      "summary": "",
+      "supply_chain_role": "資料中心高速交換器與 AI 加速模組龍頭",
+      "tags": [
+        "白牌交換器龍頭",
+        "800G/1.6T",
+        "AI 加速模組",
+        "北美 CSP"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 9566.28,
       "market_cap_updated_at": "2026-12-30"
     },
     {

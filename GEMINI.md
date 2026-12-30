@@ -18,5 +18,7 @@
    - `tags`（2～4 個關鍵字標籤）
 4. **重複股票處理規則**：
    - 不可覆蓋既有個人筆記；透過 `niche_stocks.repository.upsert_stocks()` 合併寫入，自動於 `data/backups/` 建立備份、更新 `last_mentioned_date` 與 `mention_count`，並追加動態至 `update_history`。
-5. **自動推送同步**：
+5. **自動推送同步與公開網址**：
+   - 公開分享網址：`https://tony-niche-stocks.streamlit.app/`
+   - GitHub 倉庫：`https://github.com/a27055709-source/niche-stocks-dashboard`
    - 新增或更新股票並驗證通過後，直接 `git commit` 並 `git push origin main` 讓公開網站（Streamlit Community Cloud）自動更新。

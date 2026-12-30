@@ -1,5 +1,8 @@
 # 陌生股＆冷門股研究儀表板（台股利基標的追蹤庫）
 
+- **公開分享網址**：[https://tony-niche-stocks.streamlit.app/](https://tony-niche-stocks.streamlit.app/)（公開唯讀模式，支援市值自動更新）
+- **GitHub 倉庫**：[https://github.com/a27055709-source/niche-stocks-dashboard](https://github.com/a27055709-source/niche-stocks-dashboard)
+
 這是一個可持續累積更新的 **Streamlit 互動式研究儀表板**，專門用來管理每天挖掘到的台股陌生股、冷門股與利基型標的。支援**本機編輯模式**與**雲端公開唯讀模式**自動切換。
 
 ## 核心功能
