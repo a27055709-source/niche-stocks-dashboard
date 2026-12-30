@@ -1,7 +1,100 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28 17:19:20",
+  "updated_at": "2026-12-30 23:02:51",
   "stocks": [
+    {
+      "code": "6922",
+      "name": "宸曜",
+      "market": "上櫃",
+      "sector": "電腦及週邊設備",
+      "sub_sector": "強固型邊緣 AI 運算與無風扇工業電腦",
+      "industry_position": "自有品牌 Neousys（占比 >90%），強固型邊緣 AI 工業電腦廠",
+      "products": "強固型邊緣 AI GPU 電腦（占營收近五成）、無風扇寬溫工業電腦、車載／鐵道運算平台、IP67 防水防塵軍工電腦",
+      "competitive_advantage": "逾 90% 營收來自自有品牌 Neousys，毛利率長年維持約 40%；與 NVIDIA／Intel 緊密合作，具專利散熱與強固機構設計，切入無人機／AMR 與歐美軍工專案",
+      "summary": "",
+      "supply_chain_role": "自有品牌邊緣 AI 工業電腦系統商",
+      "tags": [
+        "邊緣 AI",
+        "強固型工業電腦",
+        "自有品牌",
+        "歐美軍工無人機"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "上市",
+      "sector": "半導體",
+      "sub_sector": "藍牙音訊、固網寬頻與高速光通訊 IC",
+      "industry_position": "聯發科旗下，藍牙音訊／固網寬頻／GNSS 全球前三大",
+      "products": "藍牙音訊晶片（TWS 耳機／助輔聽器）、衛星定位（GNSS）晶片、固網寬頻（GPON／10G～50G-PON）、乙太網路晶片、AI 資料中心 400G／800G 光收發模組 PAM4 DSP 與 TIA 晶片",
+      "competitive_advantage": "聯發科（2454）集團旗下核心子公司；藍牙音訊、固網寬頻與衛星定位晶片市佔皆居全球前三大；PAM4 DSP 已打入北美大型 CSP 與全球前十大光模組廠供應鏈",
+      "summary": "",
+      "supply_chain_role": "上游網通、藍牙與光通訊 IC 設計廠（聯發科集團）",
+      "tags": [
+        "聯發科集團",
+        "全球前三大",
+        "800G 光通訊 DSP",
+        "藍牙音訊晶片"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
+    {
+      "code": "4566",
+      "name": "時碩工業",
+      "market": "上市",
+      "sector": "電機機械",
+      "sub_sector": "汽車、航太與 AI 水冷精密金屬加工",
+      "industry_position": "精密金屬垂直整合加工廠，打入 RTX／Emerson 與美系 AI 水冷鏈",
+      "products": "汽車安全／煞車／傳動精密金屬零件、航太發動機精密鑄件與推力反向器零件、工業儀表與半導體設備零件、AI 伺服器水冷快接頭／液冷板／磁浮壓縮機閥體",
+      "competitive_advantage": "具鍛造、脫蠟精密鑄造、五軸加工到真空焊接垂直整合製程（控股天陽航太）；打入 Emerson、Parker、RTX 等國際工業與航太巨頭及美系 AI 水冷供應鏈，另設泰國廠分散產地",
+      "summary": "",
+      "supply_chain_role": "航太／汽車／AI 水冷精密金屬零組件加工廠",
+      "tags": [
+        "AI 水冷散熱",
+        "航太精密鑄件",
+        "垂直整合加工",
+        "泰國廠產能"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false
+    },
     {
       "code": "8099",
       "name": "大世科",
