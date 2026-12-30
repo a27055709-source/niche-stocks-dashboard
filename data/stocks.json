@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30 23:02:51",
+  "updated_at": "2026-12-30 23:20:45",
   "stocks": [
     {
       "code": "6922",
@@ -31,7 +31,42 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 64.49,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6811",
+      "name": "宏碁資訊",
+      "market": "上櫃",
+      "sector": "資訊服務與資安",
+      "sub_sector": "企業雲端授權、微軟生態系與 AI 導入",
+      "industry_position": "宏碁旗下雲端服務龍頭，獲微軟三大高階認證（續約率約 98%）",
+      "products": "微軟 Azure／AWS／GCP 雲端服務與企業大量軟體授權（占營收逾 70%）、政府與企業客製應用開發、Agentic AI 導入與資安備份",
+      "competitive_advantage": "宏碁集團持股過半子公司，台灣少數同時獲微軟 LSP／CSP／Azure Expert MSP 三大高階認證，大型企業與政府客戶續約率約 98%",
+      "summary": "",
+      "supply_chain_role": "企業雲端授權與 AI 導入服務商（宏碁集團）",
+      "tags": [
+        "宏碁集團",
+        "微軟雲端認證",
+        "續約率 98%",
+        "Agentic AI"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 130.98,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6526",
@@ -62,7 +97,75 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 1502.52,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "6148",
+      "name": "驊宏資",
+      "market": "上櫃",
+      "sector": "資訊服務與資安",
+      "sub_sector": "金融核心軟體與公營機房系統整合",
+      "industry_position": "公營金融機房維運與銀行徵授信核心軟體供應商",
+      "products": "銀行 e-Loan／徵授信／債權與風險管理系統、伺服器／高階儲存／光纖機房建置與 7×24 維運、AI 影像分析與智慧會議系統",
+      "competitive_advantage": "兼具硬體機房維運與銀行核心軟體開發雙軌能力，主力客戶為中華郵政、臺灣銀行等大型公營機構與金融業",
+      "summary": "",
+      "supply_chain_role": "金融核心軟體與機房系統整合商",
+      "tags": [
+        "金融核心軟體",
+        "公營機構標案",
+        "機房維運",
+        "AI 影像分析"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 20.04,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "5292",
+      "name": "華懋",
+      "market": "上市",
+      "sector": "綠能環保與廠務工程",
+      "sub_sector": "半導體 VOCs 廢氣防治與超低露點除濕設備",
+      "industry_position": "台灣半導體 VOCs 設備市佔 >70%（先進製程 >90% 第一）",
+      "products": "半導體廠辦 VOCs 揮發性有機廢氣處理工程（占營收逾 80%）、NMP 回收與熱回收系統、超低露點吸附式轉輪除濕機、化學濾網與維修保養",
+      "competitive_advantage": "台灣 IC 產業 VOCs 環保設備市佔逾 70%，在 7nm～2nm 先進製程市佔更高達 90% 以上；與日本西部技研合作並提供設計到維護一條龍服務",
+      "summary": "",
+      "supply_chain_role": "上游半導體廠務環保與廢氣防治工程龍頭",
+      "tags": [
+        "VOCs 廢氣防治",
+        "先進製程市佔 90%",
+        "半導體廠務",
+        "隱形冠軍"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 91.73,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "4566",
@@ -93,7 +196,174 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 81.75,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3691",
+      "name": "碩禾",
+      "market": "上櫃",
+      "sector": "光電與綠能材料",
+      "sub_sector": "太陽能導電漿、美國模組與 AI 散熱材料",
+      "industry_position": "全球前三大太陽能導電漿廠，具美印非中產能",
+      "products": "太陽能電池正面／背面銀鋁導電漿（含 TOPCon／HJT／BC 等 N 型電池漿料）、AI 伺服器水冷散熱件、半導體／被動元件特用膠材",
+      "competitive_advantage": "國碩集團（2406）旗下，全球前三大太陽能導電漿廠；除兩岸產能外另於美國加州與印度設廠，具備歐美非中供應鏈關稅避險優勢",
+      "summary": "",
+      "supply_chain_role": "上游太陽能導電漿與散熱／特用膠材廠（國碩集團）",
+      "tags": [
+        "太陽能導電漿",
+        "全球前三大",
+        "美國在地製造",
+        "AI 水冷散熱"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 143.15,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3147",
+      "name": "大綜",
+      "market": "上櫃",
+      "sector": "資訊服務與資安",
+      "sub_sector": "半導體 AI 伺服器與跨國機房系統整合",
+      "industry_position": "半導體廠跨國機房與 AI 伺服器系統整合商（半導體占比 >60%）",
+      "products": "企業 IT 系統整合、AI GPU 伺服器主機（占營收逾 50～60%）、雲端資安與跨國機房軟硬體建置",
+      "competitive_advantage": "高科技製造與半導體客戶占營收逾 60%；緊跟晶圓代工龍頭全球擴廠，已於美、日、德、越、馬、泰設海外子公司提供一站式建置",
+      "summary": "",
+      "supply_chain_role": "企業 IT 與半導體跨國機房系統整合商",
+      "tags": [
+        "AI 伺服器整合",
+        "晶圓廠出海",
+        "系統整合",
+        "海外子公司"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 164.26,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "market": "上市",
+      "sector": "資訊服務與資安",
+      "sub_sector": "企業網通、資安與雲端加值代理龍頭",
+      "industry_position": "台灣 IT 與資安加值代理龍頭（合作夥伴 >2,500 家）",
+      "products": "代理 Cisco、Palo Alto、HPE／Juniper 等數十家國際品牌之網路資安（占比最大）、IT 基礎架構、混合雲、大數據與 AI 方案",
+      "competitive_advantage": "台灣 IT 與資安加值代理龍頭，多項國際品牌市佔居冠；合作經銷商與 SI 夥伴逾 2,500 家，並跨足東南亞市場",
+      "summary": "",
+      "supply_chain_role": "國際資安與 IT 基礎架構加值代理龍頭",
+      "tags": [
+        "資安代理龍頭",
+        "網路基礎架構",
+        "訂閱轉型",
+        "AI 資安"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 304.8,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "2480",
+      "name": "敦陽科",
+      "market": "上市",
+      "sector": "資訊服務與資安",
+      "sub_sector": "企業綜合系統整合、AI 算力與資安",
+      "industry_position": "台灣大型系統整合龍頭之一（活躍客戶 >1,600 家）",
+      "products": "企業資訊系統整合、儲存與網路設備建置、AI 算力與混合雲架構、生成式 AI 資安 MDR 防禦與技術維運顧問",
+      "competitive_advantage": "台灣老牌大型系統整合龍頭之一，活躍客戶逾 1,600 家（涵蓋半導體、IC 設計、金融、電信與政府），獲利與配息紀錄長年穩健",
+      "summary": "",
+      "supply_chain_role": "大型綜合系統整合與技術服務商",
+      "tags": [
+        "大型 SI 龍頭",
+        "AI 算力建置",
+        "混合雲資安",
+        "高配息資服"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 247.29,
+      "market_cap_updated_at": "2026-12-30"
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "market": "上市",
+      "sector": "資訊服務與資安",
+      "sub_sector": "金融醫療系統整合、雲端建置與智慧倉儲",
+      "industry_position": "大聯大體系 SI，深耕金融保險、醫療與公部門 IT 維運",
+      "products": "伺服器／儲存／公私有雲基礎架構建置（占營收逾 70%）、金融保險核心周邊系統與文件影像數位化、資安 DLP、自研智慧倉儲（WMS）與 AIOps",
+      "competitive_advantage": "大聯大控股體系背景，客戶集中金融保險、醫療機構與政府公部門；全台具在地化維運據點並結合 Dell／VMware／Microsoft 原廠支援",
+      "summary": "",
+      "supply_chain_role": "金融醫療系統整合與雲端委外服務商",
+      "tags": [
+        "大聯大體系",
+        "金融醫療 SI",
+        "智慧倉儲 WMS",
+        "公私有雲建置"
+      ],
+      "status": "待觀察",
+      "rating": 0,
+      "added_date": "2026-12-30",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 1,
+      "notes": "",
+      "update_history": [
+        {
+          "date": "2026-12-30",
+          "note": "建檔收錄"
+        }
+      ],
+      "is_demo": false,
+      "market_cap_ntd_b": 45.47,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "8099",
@@ -124,7 +394,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 211.15,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "4556",
@@ -155,7 +427,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 41.47,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "2466",
@@ -186,7 +460,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 780.56,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "2379",
@@ -217,7 +493,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 4703.26,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6782",
@@ -248,7 +526,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 219.24,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6751",
@@ -279,7 +559,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 18.07,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6446",
@@ -310,7 +592,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 5911.38,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6214",
@@ -341,7 +625,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 645.22,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "4105",
@@ -372,7 +658,9 @@
           "note": "建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 228.01,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "8272",
@@ -404,7 +692,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 47.59,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "7765",
@@ -435,7 +725,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 316.09,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "7714",
@@ -470,7 +762,9 @@
           "note": "第二批清單再次納入研究：保留既有紀錄，補齊產業地位並強化主要競爭力分析"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 53.87,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6697",
@@ -501,7 +795,9 @@
           "note": "第二批研究清單建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 21.5,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6690",
@@ -532,7 +828,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 122.7,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6590",
@@ -563,7 +861,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 65.56,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6416",
@@ -594,7 +894,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 161.73,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "6245",
@@ -625,7 +927,9 @@
           "note": "第一批資安／網通股正式建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 242.64,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "5490",
@@ -656,7 +960,9 @@
           "note": "第二批研究清單建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 53.1,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "4198",
@@ -687,7 +993,9 @@
           "note": "第二批研究清單建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 27.24,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "3285",
@@ -718,7 +1026,9 @@
           "note": "第二批研究清單建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 19.66,
+      "market_cap_updated_at": "2026-12-30"
     },
     {
       "code": "2471",
@@ -749,7 +1059,9 @@
           "note": "第二批研究清單建檔收錄"
         }
       ],
-      "is_demo": false
+      "is_demo": false,
+      "market_cap_ntd_b": 47.49,
+      "market_cap_updated_at": "2026-12-30"
     }
   ]
 }

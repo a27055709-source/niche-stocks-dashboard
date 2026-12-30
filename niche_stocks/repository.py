@@ -10,6 +10,7 @@ from typing import Any
 
 import pandas as pd
 
+from niche_stocks.market_cap import classify_market_cap
 from niche_stocks.models import StockRecord, normalize_record, normalize_tags, today_str
 
 # 專案根目錄與預設資料路徑
@@ -262,6 +263,8 @@ def dataframe_to_csv_bytes(records: list[StockRecord]) -> bytes:
                 "代號": rec["code"],
                 "股名": rec["name"],
                 "市場別": rec["market"],
+                "市值規模": classify_market_cap(rec.get("market_cap_ntd_b")),
+                "市值（億台幣）": rec.get("market_cap_ntd_b"),
                 "產業大分類": rec["sector"],
                 "產業細分類": rec["sub_sector"],
                 "產品": rec["products"],

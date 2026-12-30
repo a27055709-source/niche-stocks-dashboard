@@ -8,9 +8,11 @@ from __future__ import annotations
 
 import streamlit as st
 
+from niche_stocks.market_cap import CAP_TIER_OPTIONS
 from niche_stocks.repository import StockRepositoryError
 from niche_stocks.ui_helpers import (
     AppContext,
+    enrich_stocks_with_live_market_cap,
     filter_stocks,
     get_database_snapshot,
     invalidate_data_cache,
@@ -30,7 +32,7 @@ except StockRepositoryError as exc:
     st.button("重新載入", icon=":material/refresh:", on_click=invalidate_data_cache)
     st.stop()
 
-all_stocks = db["stocks"]
+all_stocks, live_cap_count = enrich_stocks_with_live_market_cap(db["stocks"])
 all_sectors = sorted({s["sector"] for s in all_stocks})
 all_tags = sorted({tag for s in all_stocks for tag in s["tags"]})
 read_only = is_read_only_mode()
@@ -39,6 +41,7 @@ read_only = is_read_only_mode()
 def _reset_filters() -> None:
     """一鍵重設側邊欄所有篩選條件（含 URL 綁定欄位）。"""
     st.session_state["q_search"] = ""
+    st.session_state["f_cap_tiers"] = []
     st.session_state["f_sectors"] = []
     st.session_state["f_sub_sectors"] = []
     st.session_state["f_tags"] = []
@@ -62,6 +65,16 @@ with st.sidebar:
         "全文搜尋",
         placeholder="輸入代號、股名、地位、競爭力或產品...",
         key="q_search",
+    )
+
+    cap_tiers = st.pills(
+        "市值規模",
+        CAP_TIER_OPTIONS,
+        selection_mode="multi",
+        default=[],
+        key="f_cap_tiers",
+        bind="query-params",
+        help="大型股 ≥ 500 億｜中型股 100～500 億｜小型股 < 100 億（新台幣）",
     )
 
     sectors = st.multiselect(
@@ -99,15 +112,21 @@ with st.sidebar:
     else:
         st.markdown(":blue-badge[:material/edit: 本機編輯模式]")
         st.button(
-            "重新讀取本地資料庫",
+            "重新讀取本地資料與市值",
             icon=":material/sync:",
             on_click=invalidate_data_cache,
             width="stretch",
             key="btn_reload_db",
         )
+    cap_source_note = (
+        f"市值即時更新（{live_cap_count}/{len(all_stocks)} 檔，每 6 小時快取）"
+        if live_cap_count > 0
+        else "市值使用離線快照（每 6 小時自動重試更新）"
+    )
     st.caption(
         f"收錄總數：{len(all_stocks)} 檔  \n"
-        f"最後更新：{db['updated_at']}"
+        f"{cap_source_note}  \n"
+        f"資料更新：{db['updated_at']}"
     )
 
 filtered_stocks, filter_summary = filter_stocks(
@@ -120,6 +139,7 @@ filtered_stocks, filter_summary = filter_stocks(
     tags=list(tags or []),
     min_rating_label="全部",
     date_window="全部期間",
+    cap_tiers=list(cap_tiers or []),
 )
 
 st.session_state["_app_ctx"] = AppContext(
@@ -128,6 +148,7 @@ st.session_state["_app_ctx"] = AppContext(
     updated_at=db["updated_at"],
     active_filter_summary=filter_summary,
     read_only=read_only,
+    live_cap_count=live_cap_count,
 )
 
 pg = st.navigation(

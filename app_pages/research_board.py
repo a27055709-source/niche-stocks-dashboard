@@ -1,10 +1,15 @@
-"""主頁：免左右拉動之極簡 4 欄研究總表與卡片視圖。"""
+"""主頁：免左右拉動之極簡 5 欄研究總表（含市值大／中／小型股）與卡片視圖。"""
 
 from __future__ import annotations
 
 import pandas as pd
 import streamlit as st
 
+from niche_stocks.market_cap import (
+    cap_tier_badge_markdown,
+    classify_market_cap,
+    format_market_cap_ntd_b,
+)
 from niche_stocks.models import StockRecord, build_external_links, today_str
 from niche_stocks.repository import dataframe_to_csv_bytes
 from niche_stocks.ui_helpers import (
@@ -48,14 +53,16 @@ with st.container(horizontal=True, vertical_alignment="center"):
         key="board_view_mode",
     )
 
-st.caption(f"篩選範圍：{ctx.active_filter_summary}")
+st.caption(f"篩選範圍：{ctx.active_filter_summary}  ｜  市值標準：大型 ≥ 500 億・中型 100～500 億・小型 < 100 億（新台幣）")
 
-# 精簡 3 張核心 KPI 卡
+# 精簡 4 張核心 KPI 卡
 sector_count = len({s["sector"] for s in filtered_stocks})
 sub_sector_count = len({s["sub_sector"] for s in filtered_stocks})
-tag_count = len({tag for s in filtered_stocks for tag in s["tags"]})
+large_cnt = sum(1 for s in filtered_stocks if classify_market_cap(s.get("market_cap_ntd_b")) == "大型股")
+mid_cnt = sum(1 for s in filtered_stocks if classify_market_cap(s.get("market_cap_ntd_b")) == "中型股")
+small_cnt = sum(1 for s in filtered_stocks if classify_market_cap(s.get("market_cap_ntd_b")) == "小型股")
 
-with st.grid(3, gap="medium"):
+with st.grid(4, gap="medium"):
     st.metric(
         "符合條件檔數",
         f"{len(filtered_stocks)} 檔",
@@ -65,17 +72,25 @@ with st.grid(3, gap="medium"):
         height="stretch",
     )
     st.metric(
-        "涵蓋產業分類",
-        f"{sector_count} 大類",
-        delta=f"{sub_sector_count} 個細分類",
+        "大型／中型股",
+        f"{large_cnt} 大・{mid_cnt} 中",
+        delta="≥500億 / 100～500億",
         delta_color="off",
         border=True,
         height="stretch",
     )
     st.metric(
-        "涵蓋題材標籤",
-        f"{tag_count} 項",
-        delta="可於左側多條件篩選",
+        "小型股（<100 億）",
+        f"{small_cnt} 檔",
+        delta=f"占比 {(small_cnt / len(filtered_stocks) * 100):.0f}%" if filtered_stocks else "占比 0%",
+        delta_color="off",
+        border=True,
+        height="stretch",
+    )
+    st.metric(
+        "涵蓋產業分類",
+        f"{sector_count} 大類",
+        delta=f"{sub_sector_count} 個細分類",
         delta_color="off",
         border=True,
         height="stretch",
@@ -96,6 +111,8 @@ with st.container(horizontal=True, vertical_alignment="bottom"):
         "排序方式",
         [
             "產業大分類",
+            "市值（大→小）",
+            "市值（小→大）",
             "股票代號（小→大）",
             "最近更新（新→舊）",
         ],
@@ -114,6 +131,10 @@ with st.container(horizontal=True, vertical_alignment="bottom"):
 sorted_stocks = list(filtered_stocks)
 if sort_by == "產業大分類":
     sorted_stocks.sort(key=lambda s: (s["sector"], s["sub_sector"], s["code"]))
+elif sort_by == "市值（大→小）":
+    sorted_stocks.sort(key=lambda s: (s.get("market_cap_ntd_b") is not None, s.get("market_cap_ntd_b") or 0.0), reverse=True)
+elif sort_by == "市值（小→大）":
+    sorted_stocks.sort(key=lambda s: (s.get("market_cap_ntd_b") is None, s.get("market_cap_ntd_b") or float("inf")))
 elif sort_by == "股票代號（小→大）":
     sorted_stocks.sort(key=lambda s: s["code"])
 elif sort_by == "最近更新（新→舊）":
@@ -125,11 +146,13 @@ if view_mode == "精簡總表":
     rows = []
     for s in sorted_stocks:
         links = build_external_links(s["code"], s["market"])
+        cap_val = s.get("market_cap_ntd_b")
         rows.append(
             {
                 "代號": f"`{s['code']}`  \n{market_badge_markdown(s['market'])}",
                 "股名": f"**{s['name']}**  \n[Goodinfo]({links['Goodinfo']}) · [財報狗]({links['財報狗']})",
-                "產業分類": f"**{s['sector']}**  \n{s['sub_sector']}",
+                "市值": f"{cap_tier_badge_markdown(cap_val)}  \n{format_market_cap_ntd_b(cap_val)}",
+                "產業分類": f"**{s['sector']}**  \n{_safe_md(s['sub_sector'])}",
                 "研究重點總覽": _build_research_summary_cell(s),
             }
         )
@@ -140,7 +163,7 @@ if view_mode == "精簡總表":
         width="stretch",
         height="content",
         hide_index=True,
-        alt="台股陌生股與冷門股 4 欄精簡研究總表，整合產業地位、主要競爭力、核心產品、供應鏈定位與公司簡述",
+        alt="台股陌生股與冷門股 5 欄精簡研究總表，含市值規模分級與產品、地位＆強項分析",
     )
 
     # 本機編輯模式下保留快速開啟抽屜編輯功能；公開唯讀模式保持頁面純淨
@@ -168,11 +191,16 @@ else:
         for col, s in zip(cols, row_items):
             with col:
                 with st.container(border=True, height="stretch"):
+                    cap_val = s.get("market_cap_ntd_b")
                     with st.container(horizontal=True, vertical_alignment="center"):
                         st.markdown(f"### {s['name']} `{s['code']}`")
-                        st.markdown(market_badge_markdown(s["market"]))
+                        st.markdown(
+                            f"{market_badge_markdown(s['market'])} "
+                            f"{cap_tier_badge_markdown(cap_val)} "
+                            f"`{format_market_cap_ntd_b(cap_val)}`"
+                        )
 
-                    st.caption(f"**{s['sector']} › {s['sub_sector']}**")
+                    st.caption(f"**{s['sector']} › {_safe_md(s['sub_sector'])}**")
                     st.markdown(_build_research_summary_cell(s))
 
                     if s["tags"]:

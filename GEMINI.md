@@ -10,6 +10,7 @@
    - **股名保持乾淨**：不在股名後附加「(新)」「(第2次)」等註記。
 3. **必備資料欄位**（繁體中文）：
    - `code`、`name`、`market`（上市／上櫃／興櫃）
+   - `market_cap_ntd_b`（最新市值，單位：新台幣億元；透過 `niche_stocks.market_cap.fetch_market_caps_batch()` 同步寫入離線備援快照；門檻：大型 ≥ 500 億、中型 100～500 億、小型 < 100 億）
    - `sector`（所屬產業大分類）、`sub_sector`（簡潔細分類）
    - `products`（純名詞列舉賣什麼）
    - `competitive_advantage`（合併呈現之「地位＆強項」硬事實）

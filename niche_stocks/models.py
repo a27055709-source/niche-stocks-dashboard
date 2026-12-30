@@ -35,6 +35,8 @@ DEFAULT_SECTORS: list[str] = [
     "電子零組件與利基設備",
     "半導體",
     "電腦及週邊設備",
+    "光電與綠能材料",
+    "綠能環保與廠務工程",
     "電機機械",
     "化工材料",
     "生技醫療",
@@ -73,6 +75,8 @@ class StockRecord(TypedDict):
     notes: str
     update_history: list[UpdateHistoryItem]
     is_demo: bool
+    market_cap_ntd_b: float | None
+    market_cap_updated_at: str
 
 
 def today_str() -> str:
@@ -143,6 +147,12 @@ def normalize_record(raw: dict[str, Any]) -> StockRecord:
     if not history:
         history = [{"date": added_date, "note": "初次建檔收錄"}]
 
+    raw_cap = raw.get("market_cap_ntd_b")
+    try:
+        cap_val: float | None = round(float(raw_cap), 2) if raw_cap is not None and float(raw_cap) > 0 else None
+    except (TypeError, ValueError):
+        cap_val = None
+
     return {
         "code": code,
         "name": name,
@@ -163,6 +173,8 @@ def normalize_record(raw: dict[str, Any]) -> StockRecord:
         "notes": str(raw.get("notes", "")).strip(),
         "update_history": history,
         "is_demo": bool(raw.get("is_demo", False)),
+        "market_cap_ntd_b": cap_val,
+        "market_cap_updated_at": str(raw.get("market_cap_updated_at", "")).strip(),
     }
 
 

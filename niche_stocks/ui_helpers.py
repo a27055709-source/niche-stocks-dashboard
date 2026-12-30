@@ -10,6 +10,12 @@ from typing import Any
 
 import streamlit as st
 
+from niche_stocks.market_cap import (
+    cap_tier_badge_markdown,
+    classify_market_cap,
+    fetch_market_caps_batch,
+    format_market_cap_ntd_b,
+)
 from niche_stocks.models import (
     DEFAULT_SECTORS,
     MARKET_OPTIONS,
@@ -37,6 +43,7 @@ class AppContext:
     updated_at: str
     active_filter_summary: str
     read_only: bool
+    live_cap_count: int
 
 
 def is_read_only_mode() -> bool:
@@ -78,9 +85,32 @@ def get_database_snapshot() -> dict[str, Any]:
     return _load_db_cached(mtime_ns)
 
 
+@st.cache_data(ttl="6h", show_spinner=False)
+def _fetch_live_caps_cached(code_market_pairs: tuple[tuple[str, str], ...]) -> dict[str, float]:
+    """每 6 小時自動抓一次台股最新市值，避免重複請求拖慢畫面。"""
+    return fetch_market_caps_batch(code_market_pairs)
+
+
+def enrich_stocks_with_live_market_cap(stocks: list[StockRecord]) -> tuple[list[StockRecord], int]:
+    """合併即時市值與本地快照：優先使用 6 小時快取的即時市值，無值則退回 JSON 備援快照。"""
+    pairs = tuple(sorted((s["code"], s["market"]) for s in stocks))
+    live_caps = _fetch_live_caps_cached(pairs)
+    enriched: list[StockRecord] = []
+    live_hits = 0
+    for rec in stocks:
+        copied = dict(rec)
+        live_val = live_caps.get(rec["code"])
+        if live_val is not None and live_val > 0:
+            copied["market_cap_ntd_b"] = live_val
+            live_hits += 1
+        enriched.append(copied)  # type: ignore[arg-type]
+    return enriched, live_hits
+
+
 def invalidate_data_cache() -> None:
-    """主動清除資料快取，確保即時存檔後畫面立即反映最新狀態。"""
+    """主動清除資料與市值快取，確保即時存檔或手動重新讀取時更新畫面。"""
     _load_db_cached.clear()
+    _fetch_live_caps_cached.clear()
 
 
 def status_badge_markdown(status: str) -> str:
@@ -108,6 +138,7 @@ def filter_stocks(
     tags: list[str],
     min_rating_label: str,
     date_window: str,
+    cap_tiers: list[str] | None = None,
 ) -> tuple[list[StockRecord], str]:
     """依側邊欄多維度條件篩選股票，並回傳可讀的篩選摘要文字。"""
     rating_thresholds = {"全部": 0, "3★+": 3, "4★+": 4, "5★": 5}
@@ -136,6 +167,10 @@ def filter_stocks(
             continue
         if tags and not any(t in rec["tags"] for t in tags):
             continue
+        if cap_tiers:
+            tier = classify_market_cap(rec.get("market_cap_ntd_b"))
+            if tier not in cap_tiers:
+                continue
         if min_rating > 0 and rec["rating"] < min_rating:
             continue
         if min_date_str and rec["last_mentioned_date"] < min_date_str:
@@ -174,6 +209,8 @@ def filter_stocks(
         summary_parts.append("狀態：" + "、".join(statuses))
     if tags:
         summary_parts.append("標籤：" + "、".join(tags))
+    if cap_tiers:
+        summary_parts.append("市值：" + "、".join(cap_tiers))
     if min_rating > 0:
         summary_parts.append(f"星等：{min_rating_label}")
     if date_window != "全部期間":
@@ -202,7 +239,7 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
     # 頂部摘要列
     header_badges = [
         market_badge_markdown(stock["market"]),
-        status_badge_markdown(stock["status"]),
+        cap_tier_badge_markdown(stock.get("market_cap_ntd_b")),
         f":gray-badge[:material/category: {stock['sector']} › {stock['sub_sector']}]",
     ]
     if stock["is_demo"]:
@@ -211,10 +248,9 @@ def open_stock_drawer(code: str, all_existing_tags: list[str], *, read_only: boo
     st.subheader(f"{stock['name']}（{stock['code']}）", anchor=False)
     st.markdown(" ".join(header_badges))
     st.caption(
-        f"供應鏈定位：{stock['supply_chain_role'] or '未填寫'}  ｜  "
+        f"市值：{format_market_cap_ntd_b(stock.get('market_cap_ntd_b'))}  ｜  "
         f"初次收錄：{stock['added_date']}  ｜  "
-        f"最近提及：{stock['last_mentioned_date']}（累計 {stock['mention_count']} 次）  ｜  "
-        f"目前評分：{format_stars(stock['rating'])}"
+        f"最近提及：{stock['last_mentioned_date']}（累計 {stock['mention_count']} 次）"
     )
 
     # 外部研究快速連結
